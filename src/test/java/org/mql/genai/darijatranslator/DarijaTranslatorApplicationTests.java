@@ -4,7 +4,7 @@ import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
 
 @SpringBootTest
-class EnglishToDarijaTranslatorApplicationTests {
+class DarijaTranslatorApplicationTests {
 
     @Test
     void contextLoads() {
