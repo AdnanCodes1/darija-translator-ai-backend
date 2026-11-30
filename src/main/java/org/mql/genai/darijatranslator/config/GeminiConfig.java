@@ -8,14 +8,14 @@ import org.springframework.context.annotation.Configuration;
 @Configuration
 public class GeminiConfig {
 
-    @Value("${gemini.api-key}")
+    @Value("${gemini.api-key:}")
     private String apiKey;
 
     @Bean
     public Client geminiClient() {
+        String effectiveKey = (apiKey != null && !apiKey.isBlank()) ? apiKey : "dummy-key-for-init";
         return Client.builder()
-                .apiKey(apiKey)
+                .apiKey(effectiveKey)
                 .build();
     }
-
 }
