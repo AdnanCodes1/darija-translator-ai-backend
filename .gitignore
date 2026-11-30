@@ -33,3 +33,8 @@ build/
 .vscode/
 
 .env
+
+# Database files
+data/
+*.db
+*.mv.db
